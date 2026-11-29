@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Abhi Web Scanner</string>
+    <string name="app_tagline">Secure companion for QR scanning, web sessions, status media &amp; direct chat</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_web_qr">Web &amp; QR</string>
+    <string name="nav_statuses">Statuses</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Abhi Web Scanner</string>
+    <string name="dashboard_subtitle">Companion Hub</string>
+    <string name="hero_badge_protected">Vault Protected</string>
+    <string name="hero_badge_unprotected">App Lock Off</string>
+    <string name="hero_title">Official Linked Companion</string>
+    <string name="hero_subtitle">Scan QR codes, launch isolated browser web sessions, save accessible statuses, and chat without saving contacts.</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="card_scan_qr_title">Scan QR Code</string>
+    <string name="card_scan_qr_desc">Live camera &amp; image QR decoder</string>
+    <string name="card_whatsapp_web_title">WhatsApp Web</string>
+    <string name="card_whatsapp_web_desc">Dual browser web sessions</string>
+    <string name="card_status_saver_title">Status Saver</string>
+    <string name="card_status_saver_desc">Browse &amp; save accessible media</string>
+    <string name="card_direct_chat_title">Direct Chat</string>
+    <string name="card_direct_chat_desc">Message without saving number</string>
+    <string name="card_downloads_title">Download Manager</string>
+    <string name="card_downloads_desc">Saved gallery &amp; media viewer</string>
+    <string name="card_security_title">Security Settings</string>
+    <string name="card_security_desc">PIN lock, biometrics &amp; privacy</string>
+
+    <!-- QR Scanner -->
+    <string name="scanner_title">QR Code Scanner</string>
+    <string name="scanner_instruction">Align any QR code inside the viewfinder frame. To link WhatsApp Web, open WhatsApp &gt; Linked Devices on your phone and scan the QR code shown on web.whatsapp.com.</string>
+    <string name="scanner_permission_title">Camera Access Needed</string>
+    <string name="scanner_permission_desc">Camera permission is used strictly on-device with ML Kit to decode QR codes. No images are uploaded or stored.</string>
+    <string name="scanner_grant_camera">Grant Camera Permission</string>
+    <string name="scanner_open_settings">Open App Settings</string>
+    <string name="scanner_pick_image">Scan from Image</string>
+    <string name="scanner_toggle_torch">Toggle Flashlight</string>
+    <string name="scanner_switch_camera">Switch Camera</string>
+    <string name="scanner_result_title">Decoded QR Result</string>
+    <string name="scanner_pairing_notice">Note: Scanning a WhatsApp Web QR code externally does not pair an account by itself. Use official WhatsApp &gt; Linked Devices to approve pairing.</string>
+    <string name="scanner_copy">Copy</string>
+    <string name="scanner_open_link">Open Link</string>
+    <string name="scanner_open_whatsapp">Open WhatsApp</string>
+    <string name="scanner_scan_again">Scan Again</string>
+    <string name="scanner_no_qr_found">No QR code detected in the selected image.</string>
+
+    <!-- Dual WhatsApp Web -->
+    <string name="web_title">WhatsApp Web Sessions</string>
+    <string name="web_info_banner">WhatsApp Web blocks embedded WebViews on mobile. Abhi Web Scanner launches official isolated browser sessions (Custom Tabs &amp; installed browsers) so you can run multiple sessions safely.</string>
+    <string name="web_desktop_tip">Tip: In the opened browser menu, enable "Desktop site" if web.whatsapp.com shows the mobile landing page.</string>
+    <string name="web_add_session">New Session Profile</string>
+    <string name="web_launch_session">Open Web Session</string>
+    <string name="web_open_official_wa">Open Official WhatsApp</string>
+    <string name="web_network_offline">You are offline. Connect to Wi-Fi or mobile data before opening WhatsApp Web.</string>
+
+    <!-- Status Saver -->
+    <string name="status_title">Status Saver</string>
+    <string name="status_grant_folder">Select WhatsApp .Statuses Folder</string>
+    <string name="status_setup_title">Access Accessible Status Media</string>
+    <string name="status_setup_desc">Android protects private app folders. Use the system folder picker to grant read-only access to WhatsApp\'s public Media/.Statuses folder (or WhatsApp Business), or import media directly.</string>
+    <string name="status_pick_media">Import via Photo Picker</string>
+    <string name="status_refresh">Refresh</string>
+    <string name="status_tab_images">Images</string>
+    <string name="status_tab_videos">Videos</string>
+    <string name="status_save">Save</string>
+    <string name="status_saved">Saved</string>
+    <string name="status_empty">No accessible status files found in the selected folder yet. View statuses in WhatsApp first, then tap Refresh.</string>
+
+    <!-- Direct Chat -->
+    <string name="direct_title">Direct Chat</string>
+    <string name="direct_subtitle">Start an official WhatsApp conversation without adding the number to your contacts.</string>
+    <string name="direct_country_code">Code</string>
+    <string name="direct_phone_label">Phone Number</string>
+    <string name="direct_phone_hint">Enter phone number without leading 0</string>
+    <string name="direct_message_label">Optional Message</string>
+    <string name="direct_message_hint">Hello! Reaching out via Direct Chat...</string>
+    <string name="direct_open_chat">Open WhatsApp Chat</string>
+    <string name="direct_open_business">Open WhatsApp Business</string>
+    <string name="direct_invalid_number">Please enter a valid phone number (6 to 15 digits).</string>
+
+    <!-- Download Manager & Gallery -->
+    <string name="downloads_title">Download Manager</string>
+    <string name="downloads_tab_all">All</string>
+    <string name="downloads_tab_images">Images</string>
+    <string name="downloads_tab_videos">Videos</string>
+    <string name="downloads_empty">No saved media yet. Download images or videos from Status Saver to manage and view them here.</string>
+    <string name="media_share">Share</string>
+    <string name="media_delete">Delete</string>
+
+    <!-- Security Settings & Lock Screen -->
+    <string name="security_title">Security &amp; Privacy</string>
+    <string name="security_pin_lock">App PIN Lock</string>
+    <string name="security_biometric">Fingerprint / Biometric Unlock</string>
+    <string name="security_screenshot_block">Block Screenshots &amp; Recents Preview</string>
+    <string name="security_auto_lock">Auto-Lock When Minimized</string>
+    <string name="security_save_history">Save Local QR &amp; Chat History</string>
+    <string name="security_clear_sessions">Clear Sessions &amp; Logout</string>
+    <string name="lock_enter_pin">Enter PIN to Unlock</string>
+    <string name="lock_use_biometric">Use Fingerprint</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Try again.</string>
+
+    <!-- Settings / About / Privacy -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_theme_light">Light Mode</string>
+    <string name="settings_theme_dark">Dark Mode</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_about">About Abhi Web Scanner</string>
+    <string name="settings_version">App Version</string>
+</resources>

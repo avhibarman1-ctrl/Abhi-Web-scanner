@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Abhi Web Scanner</string>
+    <string name="app_tagline">QR स्कैनिंग, वेब सत्र, स्टेटस मीडिया और डायरेक्ट चैट के लिए सुरक्षित साथी</string>
+
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_web_qr">वेब और QR</string>
+    <string name="nav_statuses">स्टेटस</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="cd_navigate_back">वापस जाएं</string>
+
+    <string name="dashboard_title">Abhi Web Scanner</string>
+    <string name="dashboard_subtitle">कंपैनियन हब</string>
+    <string name="hero_badge_protected">वॉल्ट सुरक्षित</string>
+    <string name="hero_badge_unprotected">ऐप लॉक बंद</string>
+    <string name="hero_title">आधिकारिक लिंक्ड कंपैनियन</string>
+    <string name="hero_subtitle">QR कोड स्कैन करें, अलग ब्राउज़र वेब सत्र खोलें, स्टेटस सेव करें और बिना नंबर सेव किए चैट करें।</string>
+    <string name="status_online">ऑनलाइन</string>
+    <string name="status_offline">ऑफ़लाइन</string>
+    <string name="card_scan_qr_title">QR कोड स्कैन करें</string>
+    <string name="card_scan_qr_desc">लाइव कैमरा और इमेज QR डिकोडर</string>
+    <string name="card_whatsapp_web_title">WhatsApp Web</string>
+    <string name="card_whatsapp_web_desc">डुअल ब्राउज़र वेब सत्र</string>
+    <string name="card_status_saver_title">स्टेटस सेवर</string>
+    <string name="card_status_saver_desc">सुलभ स्टेटस मीडिया देखें व सेव करें</string>
+    <string name="card_direct_chat_title">डायरेक्ट चैट</string>
+    <string name="card_direct_chat_desc">नंबर सेव किए बिना संदेश भेजें</string>
+    <string name="card_downloads_title">डाउनलोड मैनेजर</string>
+    <string name="card_downloads_desc">सेव की गई गैलरी और मीडिया व्यूअर</string>
+    <string name="card_security_title">सुरक्षा सेटिंग्स</string>
+    <string name="card_security_desc">PIN लॉक, बायोमेट्रिक और गोपनीयता</string>
+
+    <string name="scanner_title">QR कोड स्कैनर</string>
+    <string name="scanner_instruction">फ्रेम के अंदर किसी भी QR कोड को संरेखित करें। WhatsApp Web लिंक करने के लिए अपने फ़ोन में WhatsApp &gt; Linked Devices खोलें।</string>
+    <string name="scanner_permission_title">कैमरा अनुमति आवश्यक है</string>
+    <string name="scanner_permission_desc">QR कोड स्कैन करने के लिए केवल डिवाइस पर ML Kit के साथ कैमरा का उपयोग किया जाता है।</string>
+    <string name="scanner_grant_camera">कैमरा अनुमति दें</string>
+    <string name="scanner_open_settings">ऐप सेटिंग्स खोलें</string>
+    <string name="scanner_pick_image">इमेज से स्कैन करें</string>
+    <string name="scanner_toggle_torch">फ़्लैशलाइट</string>
+    <string name="scanner_switch_camera">कैमरा बदलें</string>
+    <string name="scanner_result_title">स्कैन किया गया QR परिणाम</string>
+    <string name="scanner_pairing_notice">नोट: बाहरी रूप से WhatsApp Web QR स्कैन करने से खाता लिंक नहीं होता है। पेयरिंग के लिए आधिकारिक WhatsApp &gt; Linked Devices का उपयोग करें।</string>
+    <string name="scanner_copy">कॉपी करें</string>
+    <string name="scanner_open_link">लिंक खोलें</string>
+    <string name="scanner_open_whatsapp">WhatsApp खोलें</string>
+    <string name="scanner_scan_again">फिर से स्कैन करें</string>
+    <string name="scanner_no_qr_found">चयनित छवि में कोई QR कोड नहीं मिला।</string>
+
+    <string name="web_title">WhatsApp Web सत्र</string>
+    <string name="web_info_banner">WhatsApp Web मोबाइल पर एम्बेडेड WebView को प्रतिबंधित करता है। सुरक्षित मल्टी-सत्र के लिए आधिकारिक ब्राउज़र सत्र लॉन्च किए जाते हैं।</string>
+    <string name="web_desktop_tip">सुझाव: यदि मोबाइल पेज दिखता है, तो ब्राउज़र मेनू में "Desktop site" चालू करें।</string>
+    <string name="web_add_session">नया सत्र प्रोफ़ाइल</string>
+    <string name="web_launch_session">वेब सत्र खोलें</string>
+    <string name="web_open_official_wa">आधिकारिक WhatsApp खोलें</string>
+    <string name="web_network_offline">आप ऑफ़लाइन हैं। WhatsApp Web खोलने से पहले इंटरनेट से कनेक्ट करें।</string>
+
+    <string name="status_title">स्टेटस सेवर</string>
+    <string name="status_grant_folder">WhatsApp .Statuses फ़ोल्डर चुनें</string>
+    <string name="status_setup_title">सुलभ स्टेटस मीडिया</string>
+    <string name="status_setup_desc">सिस्टम फ़ोल्डर पिकर का उपयोग करके WhatsApp के सार्वजनिक Media/.Statuses फ़ोल्डर तक पहुंच दें या सीधे मीडिया चुनें।</string>
+    <string name="status_pick_media">फोटो पिकर से जोड़ें</string>
+    <string name="status_refresh">रिफ्रेश करें</string>
+    <string name="status_tab_images">फ़ोटो</string>
+    <string name="status_tab_videos">वीडियो</string>
+    <string name="status_save">सेव करें</string>
+    <string name="status_saved">सेव हो गया</string>
+    <string name="status_empty">कोई स्टेटस फ़ाइल नहीं मिली। पहले WhatsApp में स्टेटस देखें, फिर रिफ्रेश करें।</string>
+
+    <string name="direct_title">डायरेक्ट चैट</string>
+    <string name="direct_subtitle">संपर्क में नंबर जोड़े बिना आधिकारिक WhatsApp चैट शुरू करें।</string>
+    <string name="direct_country_code">कोड</string>
+    <string name="direct_phone_label">फ़ोन नंबर</string>
+    <string name="direct_phone_hint">शुरुआती 0 के बिना नंबर दर्ज करें</string>
+    <string name="direct_message_label">वैकल्पिक संदेश</string>
+    <string name="direct_message_hint">नमस्ते! डायरेक्ट चैट से संपर्क कर रहा हूँ...</string>
+    <string name="direct_open_chat">WhatsApp चैट खोलें</string>
+    <string name="direct_open_business">WhatsApp Business खोलें</string>
+    <string name="direct_invalid_number">कृपया एक मान्य फ़ोन नंबर दर्ज करें (6 से 15 अंक)।</string>
+
+    <string name="downloads_title">डाउनलोड मैनेजर</string>
+    <string name="downloads_tab_all">सभी</string>
+    <string name="downloads_tab_images">फ़ोटो</string>
+    <string name="downloads_tab_videos">वीडियो</string>
+    <string name="downloads_empty">अभी तक कोई सहेजा गया मीडिया नहीं है।</string>
+    <string name="media_share">शेयर करें</string>
+    <string name="media_delete">हटाएं</string>
+
+    <string name="security_title">सुरक्षा और गोपनीयता</string>
+    <string name="security_pin_lock">ऐप PIN लॉक</string>
+    <string name="security_biometric">फ़िंगरप्रिंट / बायोमेट्रिक अनलॉक</string>
+    <string name="security_screenshot_block">स्क्रीनशॉट ब्लॉक करें</string>
+    <string name="security_auto_lock">बैकग्राउंड पर ऑटो-लॉक</string>
+    <string name="security_save_history">स्थानीय QR व चैट इतिहास सहेजें</string>
+    <string name="security_clear_sessions">सत्र साफ़ करें और लॉगआउट</string>
+    <string name="lock_enter_pin">अनलॉक करने के लिए PIN दर्ज करें</string>
+    <string name="lock_use_biometric">फ़िंगरप्रिंट का उपयोग करें</string>
+    <string name="lock_wrong_pin">गलत PIN। पुनः प्रयास करें।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_appearance">दिखावट</string>
+    <string name="settings_theme_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="settings_theme_light">लाइट मोड</string>
+    <string name="settings_theme_dark">डार्क मोड</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="settings_about">Abhi Web Scanner के बारे में</string>
+    <string name="settings_version">ऐप संस्करण</string>
+</resources>

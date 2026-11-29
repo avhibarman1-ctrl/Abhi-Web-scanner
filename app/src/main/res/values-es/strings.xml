@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Abhi Web Scanner</string>
+    <string name="app_tagline">Compañero seguro para escaneo QR, sesiones web, estados y chat directo</string>
+
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_web_qr">Web y QR</string>
+    <string name="nav_statuses">Estados</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="cd_navigate_back">Volver</string>
+
+    <string name="dashboard_title">Abhi Web Scanner</string>
+    <string name="dashboard_subtitle">Centro de Herramientas</string>
+    <string name="hero_badge_protected">Bóveda Protegida</string>
+    <string name="hero_badge_unprotected">Bloqueo Desactivado</string>
+    <string name="hero_title">Compañero Oficial Vinculado</string>
+    <string name="hero_subtitle">Escanea códigos QR, abre sesiones web aisladas en navegador, guarda estados accesibles y chatea sin guardar contactos.</string>
+    <string name="status_online">En línea</string>
+    <string name="status_offline">Sin conexión</string>
+    <string name="card_scan_qr_title">Escanear QR</string>
+    <string name="card_scan_qr_desc">Escáner en vivo y desde imagen</string>
+    <string name="card_whatsapp_web_title">WhatsApp Web</string>
+    <string name="card_whatsapp_web_desc">Sesiones web duales en navegador</string>
+    <string name="card_status_saver_title">Guardar Estados</string>
+    <string name="card_status_saver_desc">Ver y guardar medios accesibles</string>
+    <string name="card_direct_chat_title">Chat Directo</string>
+    <string name="card_direct_chat_desc">Enviar mensaje sin guardar número</string>
+    <string name="card_downloads_title">Gestor de Descargas</string>
+    <string name="card_downloads_desc">Galería guardada y visor multimedia</string>
+    <string name="card_security_title">Seguridad</string>
+    <string name="card_security_desc">Bloqueo PIN, biometría y privacidad</string>
+
+    <string name="scanner_title">Escáner de Código QR</string>
+    <string name="scanner_instruction">Alinea un código QR en el marco. Para vincular WhatsApp Web, abre WhatsApp &gt; Dispositivos vinculados en tu teléfono.</string>
+    <string name="scanner_permission_title">Se necesita acceso a la cámara</string>
+    <string name="scanner_permission_desc">El permiso de cámara se usa únicamente en el dispositivo con ML Kit para decodificar códigos QR.</string>
+    <string name="scanner_grant_camera">Permitir Cámara</string>
+    <string name="scanner_open_settings">Abrir Ajustes</string>
+    <string name="scanner_pick_image">Escanear Imagen</string>
+    <string name="scanner_toggle_torch">Linterna</string>
+    <string name="scanner_switch_camera">Cambiar Cámara</string>
+    <string name="scanner_result_title">Resultado QR Decodificado</string>
+    <string name="scanner_pairing_notice">Nota: Escanear un código QR externamente no vincula la cuenta por sí solo. Usa WhatsApp &gt; Dispositivos vinculados.</string>
+    <string name="scanner_copy">Copiar</string>
+    <string name="scanner_open_link">Abrir Enlace</string>
+    <string name="scanner_open_whatsapp">Abrir WhatsApp</string>
+    <string name="scanner_scan_again">Escanear Otro</string>
+    <string name="scanner_no_qr_found">No se detectó ningún código QR en la imagen seleccionada.</string>
+
+    <string name="web_title">Sesiones WhatsApp Web</string>
+    <string name="web_info_banner">WhatsApp Web restringe WebViews integrados. Abhi Web Scanner inicia sesiones oficiales aisladas en navegadores compatibles.</string>
+    <string name="web_desktop_tip">Consejo: Activa "Sitio de escritorio" en el menú del navegador si aparece la página móvil.</string>
+    <string name="web_add_session">Nueva Sesión</string>
+    <string name="web_launch_session">Abrir Sesión Web</string>
+    <string name="web_open_official_wa">Abrir WhatsApp Oficial</string>
+    <string name="web_network_offline">Sin conexión a internet. Conéctate antes de abrir WhatsApp Web.</string>
+
+    <string name="status_title">Guardar Estados</string>
+    <string name="status_grant_folder">Seleccionar Carpeta .Statuses</string>
+    <string name="status_setup_title">Medios de Estado Accesibles</string>
+    <string name="status_setup_desc">Usa el selector de carpetas del sistema para dar acceso de lectura a la carpeta Media/.Statuses de WhatsApp o importa medios directamente.</string>
+    <string name="status_pick_media">Importar desde Galería</string>
+    <string name="status_refresh">Actualizar</string>
+    <string name="status_tab_images">Imágenes</string>
+    <string name="status_tab_videos">Videos</string>
+    <string name="status_save">Guardar</string>
+    <string name="status_saved">Guardado</string>
+    <string name="status_empty">No se encontraron estados accesibles. Mira estados en WhatsApp primero y luego toca Actualizar.</string>
+
+    <string name="direct_title">Chat Directo</string>
+    <string name="direct_subtitle">Inicia un chat oficial de WhatsApp sin agregar el número a tus contactos.</string>
+    <string name="direct_country_code">Código</string>
+    <string name="direct_phone_label">Número de Teléfono</string>
+    <string name="direct_phone_hint">Ingresa el número sin el 0 inicial</string>
+    <string name="direct_message_label">Mensaje Opcional</string>
+    <string name="direct_message_hint">¡Hola! Te escribo desde Chat Directo...</string>
+    <string name="direct_open_chat">Abrir Chat en WhatsApp</string>
+    <string name="direct_open_business">Abrir WhatsApp Business</string>
+    <string name="direct_invalid_number">Ingresa un número válido (6 a 15 dígitos).</string>
+
+    <string name="downloads_title">Gestor de Descargas</string>
+    <string name="downloads_tab_all">Todo</string>
+    <string name="downloads_tab_images">Imágenes</string>
+    <string name="downloads_tab_videos">Videos</string>
+    <string name="downloads_empty">Aún no hay medios guardados.</string>
+    <string name="media_share">Compartir</string>
+    <string name="media_delete">Eliminar</string>
+
+    <string name="security_title">Seguridad y Privacidad</string>
+    <string name="security_pin_lock">Bloqueo con PIN</string>
+    <string name="security_biometric">Huella / Biometría</string>
+    <string name="security_screenshot_block">Bloquear Capturas de Pantalla</string>
+    <string name="security_auto_lock">Bloqueo Automático al Minimizar</string>
+    <string name="security_save_history">Guardar Historial Local</string>
+    <string name="security_clear_sessions">Cerrar Sesiones y Limpiar</string>
+    <string name="lock_enter_pin">Ingresa el PIN para Desbloquear</string>
+    <string name="lock_use_biometric">Usar Huella Digital</string>
+    <string name="lock_wrong_pin">PIN incorrecto. Inténtalo de nuevo.</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Modo Claro</string>
+    <string name="settings_theme_dark">Modo Oscuro</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_privacy_policy">Política de Privacidad</string>
+    <string name="settings_about">Acerca de Abhi Web Scanner</string>
+    <string name="settings_version">Versión</string>
+</resources>

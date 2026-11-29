@@ -1,0 +1,6 @@
+{
+  "name": "Abhi Web Scanner",
+  "description": "Independent companion utility for QR code scanning, browser-based WhatsApp Web session management, direct chat links, status media saving, and PIN/biometric privacy lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
